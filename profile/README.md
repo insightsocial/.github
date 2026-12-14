@@ -1,8 +1,8 @@
 # InsightSocial
 
-**Social media data API, MCP server and Chrome extension. Public data from 25 platforms, one account, one credit balance.**
+**Public data API, MCP server and Chrome extension. Reviews, comments and leads from 106 platforms, one account, one credit balance.**
 
-InsightSocial collects public data from Instagram, TikTok, Facebook, LinkedIn, X (Twitter), Threads, YouTube, Reddit, Pinterest, Bluesky, Telegram, Twitch and 13 more platforms, and hands it to you as rows: posts, comments, profiles, followers and contact details. There are two ways in. A REST API and a hosted MCP server return that data to your scripts and AI agents, across all 25 platforms. A Chrome extension scrapes the pages you are already looking at, with no code, on 9 of them. Both draw on the same credit balance.
+InsightSocial collects public data from TikTok, LinkedIn, X (Twitter), YouTube, Reddit, Google Maps, Amazon, Trustpilot, the app stores and many more sites, and hands it to you as rows: reviews, comments, posts, profiles, businesses and contact details. There are two ways in. A REST API and a hosted MCP server return that data to your scripts and AI agents, across 106 platforms. A Chrome extension exports the page you already have open, with no code, on 22 sites. Both draw on the same credit balance.
 
 ## Start here
 
@@ -17,14 +17,13 @@ InsightSocial collects public data from Instagram, TikTok, Facebook, LinkedIn, X
 | Wire the API into your own agent | [Using an AI agent](https://www.insightsocial.app/docs/ai-agents) |
 | Generate a client or agent tools from OpenAPI | [OpenAPI spec](https://github.com/insightsocial/openapi), live at `api.insightsocial.app/v1/openapi.json` |
 | Use the API inside n8n workflows | [n8n node](https://github.com/insightsocial/n8n-nodes-insightsocial): Settings → Community nodes → `n8n-nodes-insightsocial` |
-| Get this week's top TikToks and Reels in your niche, plus a brief on why they spread, every morning in n8n | [n8n-viral-content-radar](https://github.com/insightsocial/n8n-viral-content-radar) |
-| Build a list of Instagram creators in your niche with their contact emails, in n8n | [n8n-creator-outreach-list](https://github.com/insightsocial/n8n-creator-outreach-list) |
+| Get this week's top short videos in your niche, plus a brief on why they spread, every morning in n8n | [n8n-viral-content-radar](https://github.com/insightsocial/n8n-viral-content-radar) |
 | Try an endpoint before writing code | [API Explorer](https://www.insightsocial.app/portal/api/explorer) |
 | Read the facts: sources, limits, what is not supported | [FACTS.md](https://github.com/insightsocial/insightsocial/blob/main/FACTS.md) |
 
 ## The API
 
-300+ GET endpoints over 25 platforms. Every call uses the same `x-api-key` header and returns the same JSON envelope, so switching platforms means changing one path segment.
+1,200+ GET endpoints over 106 platforms. Every call uses the same `x-api-key` header and returns the same JSON envelope, so switching platforms means changing one path segment.
 
 ```bash
 curl "https://api.insightsocial.app/v1/tiktok/profile?handle=nasa" \
@@ -39,7 +38,7 @@ Full reference: [insightsocial.app/docs](https://www.insightsocial.app/docs)
 
 ## The Chrome extension
 
-Open a supported page, such as a hashtag, a group, a profile or a post. The side panel recognizes what kind of page it is and collects it in your own browser session. Your password and cookies are never shared with us. Results land in the [web portal](https://www.insightsocial.app/portal/history), where you can filter them and export to Google Sheets, CSV, Excel or JSON.
+Open a supported page, such as a Google Maps search, an Amazon product's reviews, a TikTok video or a post on X. The side panel recognizes what kind of page it is and collects it in your own browser session. Your password and cookies are never shared with us. Results land in the [web portal](https://www.insightsocial.app/portal/history), where you can filter them and export to Google Sheets, CSV, Excel or JSON.
 
 ## Pricing
 
@@ -58,4 +57,4 @@ One-time packs never expire. See [insightsocial.app/pricing](https://www.insight
 - Support: [support@insightsocial.app](mailto:support@insightsocial.app)
 - X: [@dovy_dev](https://x.com/dovy_dev)
 
-<sub>InsightSocial is not affiliated with Meta, ByteDance, X Corp, Microsoft, Google, Reddit or Pinterest. Platform names are trademarks of their respective owners.</sub>
+<sub>InsightSocial is not affiliated with any of the platforms it reads. Platform names are trademarks of their respective owners.</sub>
