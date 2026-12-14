@@ -17,7 +17,8 @@ InsightSocial collects public data from TikTok, LinkedIn, X (Twitter), YouTube, 
 | Wire the API into your own agent | [Using an AI agent](https://www.insightsocial.app/docs/ai-agents) |
 | Generate a client or agent tools from OpenAPI | [OpenAPI spec](https://github.com/insightsocial/openapi), live at `api.insightsocial.app/v1/openapi.json` |
 | Use the API inside n8n workflows | [n8n node](https://github.com/insightsocial/n8n-nodes-insightsocial): Settings → Community nodes → `n8n-nodes-insightsocial` |
-| Get this week's top short videos in your niche, plus a brief on why they spread, every morning in n8n | [n8n-viral-content-radar](https://github.com/insightsocial/n8n-viral-content-radar) |
+| Get this week's top TikToks and YouTube Shorts in your niche, plus a brief on why they spread, every morning in n8n | [n8n-tiktok-youtube-trend-radar](https://github.com/insightsocial/n8n-tiktok-youtube-trend-radar) |
+| Build a list of TikTok and YouTube creators in your niche with their public business emails, in n8n | [n8n-tiktok-youtube-creator-list](https://github.com/insightsocial/n8n-tiktok-youtube-creator-list) |
 | Try an endpoint before writing code | [API Explorer](https://www.insightsocial.app/portal/api/explorer) |
 | Read the facts: sources, limits, what is not supported | [FACTS.md](https://github.com/insightsocial/insightsocial/blob/main/FACTS.md) |
 
