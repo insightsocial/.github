@@ -1,6 +1,6 @@
 # InsightSocial
 
-**Public data API, MCP server and Chrome extension. Reviews, comments and leads from 106 platforms, one account, one credit balance.**
+**Public data API, MCP server and Chrome extension. Reviews, comments and leads from 106 platforms, one account.**
 
 InsightSocial collects public data from TikTok, LinkedIn, X (Twitter), YouTube, Reddit, Google Maps, Amazon, Trustpilot, the app stores and many more sites, and hands it to you as rows: reviews, comments, posts, profiles, businesses and contact details. There are two ways in. A REST API and a hosted MCP server return that data to your scripts and AI agents, across 106 platforms. A Chrome extension exports the page you already have open, with no code, on 22 sites. Both draw on the same credit balance.
 
@@ -43,14 +43,15 @@ Open a supported page, such as a Google Maps search, an Amazon product's reviews
 
 ## Pricing
 
-Free to start, with no credit card. One balance covers both API calls and exported rows.
+Free to start, with no credit card.
 
-| | Free | Pro |
-| --- | --- | --- |
-| Credits / month | 500 | 10,000 |
-| Price | $0 | $9.99/mo, or $7.99/mo billed yearly |
+| | Free | Pro | 30-Day Pass |
+| --- | --- | --- | --- |
+| Price | $0 | $9.99/mo, or $7.99/mo billed yearly | $19 once, no renewal |
+| Extension exports | 500 rows / month | Unlimited | Unlimited for 30 days |
+| API credits / month | The same 500, shared with exports | 10,000, separate from exports | — |
 
-One-time packs never expire. See [insightsocial.app/pricing](https://www.insightsocial.app/pricing).
+One-time credit packs never expire. See [insightsocial.app/pricing](https://www.insightsocial.app/pricing).
 
 ## Contact
 
